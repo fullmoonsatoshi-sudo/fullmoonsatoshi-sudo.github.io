@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.fullmoonsatoshisudo.lotojinja",
+      "sha256_cert_fingerprints": [
+        "3E:70:1E:E8:A8:A5:67:FF:5F:BA:EC:7F:9C:1C:7E:21:03:92:FD:33:09:B3:8A:CD:6E:C8:63:CD:18:92:FD:44"
+      ]
+    }
+  }
+]
